@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTopUp - Game Top-Up Platform</title>
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="images/novatopup-logo.svg" type="image/svg+xml">
+</head>
+<body class="bg-gray-50 text-gray-800 font-inter">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 flex items-center justify-between px-4 py-3 bg-gradient-to-r from-purple-600 to-blue-600 shadow-md">
+    <div class="flex items-center space-x-2">
+      <img src="images/novatopup-logo.svg" alt="NovaTopUp Logo" class="h-10">
+      <span class="text-white text-lg font-poppins font-semibold">NovaTopUp</span>
+    </div>
+    <nav class="hidden md:flex space-x-6 text-white font-medium">
+      <a href="#home" class="hover:underline">Home</a>
+      <a href="#history" class="hover:underline">History</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </nav>
+    <button id="menu-toggle" class="md:hidden text-white focus:outline-none">☰</button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden bg-gradient-to-r from-purple-600 to-blue-600 text-white p-4 space-y-3 md:hidden">
+    <a href="#home" class="block">Home</a>
+    <a href="#history" class="block">History</a>
+    <a href="#about" class="block">About</a>
+    <a href="#contact" class="block">Contact</a>
+  </div>
+
+  <!-- Main -->
+  <main id="app" class="p-4 md:p-8"></main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center p-6 mt-10 relative">
+    <p>© 2025 NovaTopUp. All Rights Reserved.</p>
+    <button class="fixed bottom-6 right-6 bg-blue-600 hover:bg-blue-700 text-white px-5 py-3 rounded-full shadow-lg transition">Help & Support</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
